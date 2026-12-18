@@ -80,5 +80,10 @@
   "fb": "2900903073615165",
   "fb_etat": "SCHEDULED",
   "fb_cover": true
+ },
+ "video16-ordre-chargement": {
+  "fb": "1912955170057415",
+  "fb_etat": "SCHEDULED",
+  "fb_cover": true
  }
 }
